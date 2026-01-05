@@ -1,0 +1,49 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+debug.log*
+logs/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+node_repl_history
+
+# Environment files
+.env
+.env.*.local
+.env.local
+
+# Dependency directories
+.pnp/
+.pnp.js
+
+# Build / output
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+*.tgz
+
+# Next.js, Vite, SvelteKit, Parcel, etc.
+.next/
+.vite/
+.svelte-kit/
+.parcel-cache/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Misc caches
+.cache/
+.tmp/
+*.log
